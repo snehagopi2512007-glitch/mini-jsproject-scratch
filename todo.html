@@ -1,0 +1,21 @@
+<input id="input">
+<button onclick="appeartext()">add</button>
+<ul id="list-container">
+    <li>This is sneha
+    <button onclick="disappeartext(event)">delete</button>
+    </li>
+    
+</ul>
+<script>
+    function appeartext()
+    {
+        var a=document.getElementById("input")
+        var b=document.getElementById("list-container")
+        var c=document.createElement("li")
+        c.innerHTML=a.value+"<button onclick='disappeartext(event)'>delete</button>"
+        b.append(c)
+    }
+    function disappeartext(event){
+          event.target.parentElement.remove()
+    }
+</script>
